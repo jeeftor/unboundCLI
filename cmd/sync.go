@@ -108,6 +108,7 @@ func syncDryRunMode(cmd *cobra.Command) (bool, error) {
 func applyRuntimeEndpoint(opts *sync.SyncOptions, runtime *runtimeapp.Runtime) {
 	opts.CaddyServerIP = runtime.CaddyEndpoint.ServerIP
 	opts.CaddyServerPort = runtime.CaddyEndpoint.ServerPort
+	opts.CaddyAdminHost = runtime.CaddyEndpoint.AdminHost
 }
 
 func runSyncAll(cmd *cobra.Command, args []string) error {

@@ -85,6 +85,7 @@ func runCaddySyncCloudflare(cmd *cobra.Command, args []string) error {
 			DryRun:             !cfApply,
 			CaddyServerIP:      runtime.CaddyEndpoint.ServerIP,
 			CaddyServerPort:    runtime.CaddyEndpoint.ServerPort,
+			CaddyAdminHost:     runtime.CaddyEndpoint.AdminHost,
 			EntryDescription:   cfEntryDescription,
 			LegacyDescriptions: cfLegacyDescriptions,
 			Verbose:            verbose,

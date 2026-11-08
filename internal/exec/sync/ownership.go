@@ -75,6 +75,7 @@ type BaseSyncOptions struct {
 	DryRun             bool
 	CaddyServerIP      string
 	CaddyServerPort    int
+	CaddyAdminHost     string // admin API host override; empty → CaddyServerIP
 	EntryDescription   string
 	LegacyDescriptions []string
 	Verbose            bool

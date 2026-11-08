@@ -71,6 +71,14 @@ For PRs, include a short description, the commands you ran, any linked issue,
 and screenshots or terminal output when changing TUI or CLI presentation. Note
 configuration or credential handling changes explicitly.
 
+## Debugging
+
+For Caddy/Cloudflare/Authentik network debugging (502s, double-logins, "WAN
+down", wrong upstreams, "service unreachable"), see the homelab runbook at
+`~/devel/homelab/caddy/DEBUGGING.md`. It covers where things live, deployment
+flow, live config inspection via the admin API, Cloudflare tunnel details, and
+end-to-end debug recipes.
+
 ## Security & Configuration Tips
 
 Do not commit real OPNSense, Cloudflare, Caddy, or AdGuard credentials. Local

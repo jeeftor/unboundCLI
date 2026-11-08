@@ -55,6 +55,7 @@ func runCaddyPushCloudflare(cmd *cobra.Command, args []string) error {
 	caddyIP := cpCFCaddyIP
 	caddyPort := cpCFCaddyPort
 	serviceURL := cpCFCaddyServiceURL
+	caddyAdminHost := ""
 
 	if caddyIP == "" || caddyPort == 0 {
 		extCfg, extErr := config.LoadExtendedConfig()
@@ -65,6 +66,7 @@ func runCaddyPushCloudflare(cmd *cobra.Command, args []string) error {
 			if caddyPort == 0 && extCfg.Caddy.ServerPort != 0 {
 				caddyPort = extCfg.Caddy.ServerPort
 			}
+			caddyAdminHost = extCfg.Caddy.AdminHost
 		}
 	}
 	if caddyPort == 0 {
@@ -85,6 +87,7 @@ func runCaddyPushCloudflare(cmd *cobra.Command, args []string) error {
 	}
 
 	caddyClient := api.NewCaddyClient(caddyIP, caddyPort)
+	caddyClient.AdminHost = caddyAdminHost
 
 	options := sync2.CaddyToCloudflareSyncOptions{
 		DryRun:           cpCFDryRun,

@@ -12,6 +12,7 @@ type SyncOptions struct {
 	DryRun             bool
 	CaddyServerIP      string
 	CaddyServerPort    int
+	CaddyAdminHost     string
 	EntryDescription   string
 	LegacyDescriptions []string
 	Verbose            bool

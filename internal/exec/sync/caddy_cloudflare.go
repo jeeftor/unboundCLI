@@ -44,6 +44,7 @@ type CloudflareEntry struct {
 func SyncCaddyWithCloudflare(unboundClient *api.Client, options CaddyCloudflareSyncOptions) (*CaddyCloudflareSyncResult, error) {
 	// Fetch hostname map from Caddy
 	caddyClient := api.NewCaddyClient(options.CaddyServerIP, options.CaddyServerPort)
+	caddyClient.AdminHost = options.CaddyAdminHost
 	hostnameMap, err := caddyClient.GetHostnameMap()
 	if err != nil {
 		logging.Error("Error fetching Caddy hostnames", "error", err)

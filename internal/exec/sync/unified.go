@@ -36,6 +36,7 @@ func UnifiedCaddySync(
 
 	// Fetch hostname map from Caddy once (shared by both syncs)
 	caddyClient := api.NewCaddyClient(options.CaddyServerIP, options.CaddyServerPort)
+	caddyClient.AdminHost = options.CaddyAdminHost
 	hostnameMap, err := caddyClient.GetHostnameMap()
 	if err != nil {
 		logging.Error("Error fetching Caddy hostnames", "error", err)

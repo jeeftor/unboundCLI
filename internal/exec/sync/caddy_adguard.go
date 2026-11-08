@@ -36,6 +36,7 @@ func SyncCaddyWithAdguard(
 	options CaddyAdguardSyncOptions,
 ) (*AdguardSyncResult, error) {
 	caddyClient := api.NewCaddyClient(options.CaddyServerIP, options.CaddyServerPort)
+	caddyClient.AdminHost = options.CaddyAdminHost
 
 	// Fetch hostname map from Caddy
 	hostnameMap, err := caddyClient.GetHostnameMap()
