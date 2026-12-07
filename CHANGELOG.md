@@ -5,7 +5,24 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.6.5] - 2026-12-07
+
+### <!-- 1 -->🐛 Bug Fixes
+
+- honor caddy admin_host in sync code paths ([1f3ea82](1f3ea82ff724067f240429aad8f9a2c08eea9c26))
+
+
+### <!-- 3 -->📚 Documentation
+
+- update changelog ([d9fa503](d9fa503fa5f377a34cdd752dec651593d3c68617))
+
+
+### <!-- 6 -->🧪 Testing
+
+- cover admin_host override in unbound sync path ([e21b5c1](e21b5c1edafeeabba03ae88335ad2100c4517494))
+
+
+## [0.6.4] - 2026-09-23
 
 ### <!-- 1 -->🐛 Bug Fixes
 
